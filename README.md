@@ -34,8 +34,7 @@ pip install -e ".[dev]"
 llmdb
 ```
 
-The editable install path above was validated on Linux with Python 3.10 and GDB
-on `$PATH`.
+Tested on Linux with Python 3.10.
 
 ## Example client configuration
 
@@ -77,10 +76,6 @@ See [docs/quickstart.md](docs/quickstart.md) for a fuller walkthrough and troubl
 ## Development
 
 ```bash
-# Install dev dependencies
-pip install -e ".[dev]"
-
-# Run tests
 pytest
 ```
 
